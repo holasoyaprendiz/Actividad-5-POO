@@ -1,6 +1,6 @@
 # Actividad 5
 
-Proyecto de **Programación Orientada a Objetos (POO)** desarrollado en **Java (AWT / Swing)** en **Apache NetBeans** para gestionar el ingreso y salida de huéspedes en un hotel de 10 habitaciones simples.
+Proyecto de **Programación Orientada a Objetos (POO)** desarrollado en **Java (AWT / Swing)** en **Apache NetBeans** 
 
 ## Información académica
 - **Universidad:** Universidad Nacional de Colombia — Sede Medellín
